@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
+*.pt
+*.pth
+*.safetensors
+datasets/
